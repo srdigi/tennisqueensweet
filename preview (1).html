@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071b14">
+
+<title>Tennis Queen™ | Sweety</title>
+<meta name="description" content="Join Tennis Queen Sweety's tennis community for tennis discussions, match insights and updates.">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  min-height:100vh;
+  font-family:Arial,Helvetica,sans-serif;
+  background:
+  radial-gradient(ellipse at top,#174e35 0%,#071b14 60%,#020806 100%);
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:16px;
+  overflow-x:hidden;
+}
+
+.card{
+  width:100%;
+  max-width:430px;
+  min-height:620px;
+  max-height:94vh;
+  border:1px solid rgba(220,255,180,.2);
+  border-radius:28px;
+  background:linear-gradient(160deg,rgba(18,55,37,.95),rgba(3,15,10,.98));
+  box-shadow:0 0 45px rgba(30,255,130,.12);
+  padding:28px 22px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+
+.card:before{
+  content:"";
+  position:absolute;
+  width:280px;height:280px;
+  border-radius:50%;
+  background:#b8ff5a;
+  filter:blur(110px);
+  opacity:.12;
+  top:-100px;right:-80px;
+}
+
+.logo{
+  width:94px;height:94px;
+  border-radius:50%;
+  border:2px solid #d8ff83;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:46px;
+  background:#10291b;
+  box-shadow:0 0 25px #9eff4230;
+  margin-bottom:20px;
+  position:relative;
+}
+
+.tag{
+  font-size:11px;
+  letter-spacing:4px;
+  color:#c7f87a;
+  margin-bottom:12px;
+  font-weight:bold;
+}
+
+h1{
+  font-size:clamp(28px,8vw,38px);
+  font-weight:900;
+  line-height:1.15;
+  letter-spacing:-1px;
+}
+
+h1 span{color:#d6ff79}
+
+.subtitle{
+  font-size:14px;
+  color:#c1d5c7;
+  margin-top:12px;
+  line-height:1.6;
+  max-width:310px;
+}
+
+.line{
+  width:65px;height:3px;
+  background:#d5ff77;
+  border-radius:10px;
+  margin:22px auto;
+}
+
+.features{
+  display:flex;
+  gap:8px;
+  justify-content:center;
+  flex-wrap:wrap;
+  margin-bottom:25px;
+}
+
+.features span{
+  padding:9px 12px;
+  border:1px solid #ffffff18;
+  background:#ffffff08;
+  border-radius:30px;
+  font-size:11px;
+  color:#d9e9db;
+}
+
+.join{
+  width:100%;
+  max-width:320px;
+  display:block;
+  text-decoration:none;
+  color:#07110a;
+  background:linear-gradient(90deg,#caff72,#eaffb1);
+  padding:18px 20px;
+  border-radius:15px;
+  font-weight:900;
+  font-size:16px;
+  letter-spacing:.4px;
+  box-shadow:0 8px 30px #b7ff5540;
+  transition:.25s;
+  animation:pulse 2.2s infinite;
+}
+
+.join:hover{
+  transform:translateY(-3px);
+  box-shadow:0 12px 35px #b7ff5570;
+}
+
+.note{
+  font-size:11px;
+  color:#8fa99a;
+  margin-top:15px;
+  line-height:1.5;
+}
+
+footer{
+  font-size:10px;
+  color:#718879;
+  margin-top:30px;
+  letter-spacing:1px;
+}
+
+@keyframes pulse{
+  0%,100%{box-shadow:0 0 0 0 #caff7230}
+  50%{box-shadow:0 0 0 9px #caff7200}
+}
+
+@media(max-height:700px){
+ .card{min-height:unset;padding:22px 18px}
+ .logo{width:72px;height:72px;font-size:36px;margin-bottom:12px}
+ .line{margin:15px auto}
+ footer{margin-top:18px}
+}
+</style>
+</head>
+
+<body>
+<main class="card">
+
+  <div class="logo">🎾</div>
+
+  <div class="tag">WELCOME TO THE COURT</div>
+
+  <h1>TENNIS QUEEN™<br><span>{ SWEETY }</span></h1>
+
+  <p class="subtitle">
+    Your Tennis Community.<br>
+    Match Discussions • Tennis Updates • Game Insights
+  </p>
+
+  <div class="line"></div>
+
+  <div class="features">
+    <span>🎾 Tennis Talks</span>
+    <span>🏆 Match Updates</span>
+    <span>💚 Community</span>
+  </div>
+
+  <a class="join"
+     href="https://t.me/+kwMdHk4SGsAyNWZl"
+     target="_blank"
+     rel="noopener noreferrer">
+     JOIN TENNIS COMMUNITY ↗
+  </a>
+
+  <p class="note">
+    Join our Telegram community for tennis discussions
+    and updates. Play smart, enjoy tennis.
+  </p>
+
+  <footer>© TENNIS QUEEN™ • SWEETY</footer>
+
+</main>
+</body>
+</html>
